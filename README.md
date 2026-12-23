@@ -53,8 +53,8 @@ Building low-level systems, networked dev tools, and from-scratch engines, plus 
       Minimal HTTP server handling GET/POST file read and write directly via syscalls.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kr0issant/tensor-foundry"><b>tensor-foundry</b></a> <code>Python</code><br/>
-      Scikit-learn–style machine learning library built from scratch.
+      <a href="https://github.com/Squared-Sense"><b>Squared Sense</b></a> <code>Python</code><br/>
+      Co-authored multi-LOD 3D voxel world model for Minecraft for the IITM conference (Spatial JEPA + Event-Driven Shell Gating). Built wrapper mod, visualizer, and pipeline tooling.
     </td>
   </tr>
   <tr>
@@ -71,11 +71,11 @@ Building low-level systems, networked dev tools, and from-scratch engines, plus 
 
 ### Applied ML, Club & Hackathon Work
 
-- **[Squared Sense](https://github.com/Squared-Sense/Squared-Sense-World-Model)** &amp; **[squared-sense-mc](https://github.com/Squared-Sense/squared-sense-mc)** — World model and Minecraft agent collaboration *(Python)*.
+- **[Reinforce-Student-Dashboard](https://github.com/Reinforce-SST/Reinforce-Student-Dashboard)** &amp; **[YUVI](https://github.com/Reinforce-SST/YUVI)** — Student dashboard *(React, TypeScript, FastAPI)* and Discord ticket/utility bot *(Python)* for Reinforce Club SST.
+- **[tensor-foundry](https://github.com/Kr0issant/tensor-foundry)** — Scikit-learn–style machine learning library built from scratch *(Python)*.
 - **[atc_rl_api](https://github.com/Kr0issant/atc_rl_api)** — RL environment for training ATC manager AI agents using OpenEnv; won Round 1 of the Meta hackathon *(Python)*.
 - **[deepfake-detection-model](https://github.com/Kr0issant/deepfake-detection-model)** — Video (with timestamps) and image deepfake detection model *(Python, collaboration)*.
-- **[Decode-SIH-2026-Team-Zeniths](https://github.com/Kr0issant/Decode-SIH-2026-Team-Zeniths)** — Underground water-leak detection fusing Sentinel-2 NDVI anomalies, billing gaps, and citizen reports ([live demo](https://neerdrishti-web.onrender.com)).
-- **[Reinforce-Student-Dashboard](https://github.com/Reinforce-SST/Reinforce-Student-Dashboard)** &amp; **[YUVI](https://github.com/Reinforce-SST/YUVI)** — Student dashboard *(React, TypeScript, FastAPI)* and Discord ticket/utility bot *(Python)* for Reinforce Club SST.
+- **[Decode-SIH-2026](https://github.com/Kr0issant/Decode-SIH-2026-Team-Zeniths)** — Underground water-leak detection fusing Sentinel-2 NDVI anomalies, billing gaps, and citizen reports ([live demo](https://neerdrishti-web.onrender.com)).
 
 ---
 
