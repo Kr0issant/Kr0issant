@@ -73,7 +73,7 @@ Building low-level systems, networked dev tools, and from-scratch engines, plus 
 
 - **[Reinforce-Student-Dashboard](https://github.com/Reinforce-SST/Reinforce-Student-Dashboard)** &amp; **[YUVI](https://github.com/Reinforce-SST/YUVI)** — Student dashboard *(React, TypeScript, FastAPI)* and Discord ticket/utility bot *(Python)* for Reinforce Club SST.
 - **[tensor-foundry](https://github.com/Kr0issant/tensor-foundry)** — Scikit-learn–style machine learning library built from scratch *(Python)*.
-- **[atc_rl_api](https://github.com/Kr0issant/atc_rl_api)** — RL environment for training ATC manager AI agents using OpenEnv; won Round 1 of the Meta hackathon *(Python)*.
+- **[atc_rl_api](https://github.com/Kr0issant/atc_rl_api)** — RL environment for training ATC manager AI agents using OpenEnv *(Python)*.
 - **[deepfake-detection-model](https://github.com/Kr0issant/deepfake-detection-model)** — Video (with timestamps) and image deepfake detection model *(Python, collaboration)*.
 - **[Decode-SIH-2026](https://github.com/Kr0issant/Decode-SIH-2026-Team-Zeniths)** — Underground water-leak detection fusing Sentinel-2 NDVI anomalies, billing gaps, and citizen reports ([live demo](https://neerdrishti-web.onrender.com)).
 
